@@ -8,6 +8,29 @@
   </head>
   <body>
     <h1>Recipe List</h1>
+    <hr />
+    <div>
+      <h3>Add a new recipe!</h3>
+      <form id="recipeForm">
+        <label>
+          Name:
+          <input type="text" name="rName" required />
+        </label>
+        <br />
+        <label>
+          Image URL:
+          <input type="url" name="imgURL" required />
+        </label>
+        <br />
+        <label>
+          Description:
+          <input type="textarea" name="description" required />
+        </label>
+        <br />
+        <button type="submit">Submit</button>
+      </form>
+    </div>
+    <hr />
     <div id="recipeList"></div>
     <hr />
     <div id="singleRec"></div>
